@@ -1,0 +1,21 @@
+name: It read my hive wrong
+description: A bee, gifted star or mutation was wrong, or the hive wasn't found
+labels: [bug]
+body:
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag in the original screenshot. This page is public, so cover your username and chat first.
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What was wrong?
+      placeholder: Column 2, third from the top says Vector, but it's a gifted Ninja
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes:
+      label: Device and graphics level
+      placeholder: Windows PC, graphics 8

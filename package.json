@@ -1,0 +1,13 @@
+{
+  "name": "hive-combo-helper",
+  "private": true,
+  "description": "Plans Bee Swarm Simulator hive combos from a screenshot of your hive",
+  "homepage": "https://bss.vams.dev",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/planner.test.mjs"
+  }
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hive Combo Helper</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><h1>Hive Combo Helper</h1><button type="button" id="save" class="needs">Save picture</button><button type="button" class="browse needs">New screenshot</button></header>
+<input type="file" id="file" accept="image/*" hidden>
+<section id="drop"><p id="dropMsg">Drop a hive screenshot here</p><p>Stand in front of your hive so every slot is visible. You can also paste with Ctrl+V. The picture stays on your computer.</p><button type="button" class="main browse">Choose a screenshot</button></section>
+<main class="needs">
+  <div class="view"><div id="stage"></div><div id="player" hidden><button type="button" id="prev">Back</button><span id="where" aria-live="polite"></span><button type="button" id="next">Next step</button><button type="button" id="result">Show finished hive</button></div></div>
+  <div class="side"><nav class="tabs" role="tablist"><button type="button" role="tab" data-tab="check">Check hive</button><button type="button" role="tab" data-tab="combos">Combos</button><button type="button" role="tab" data-tab="plan">Best plan<span id="planCount"></span></button></nav>
+  <label id="overlapWrap"><input type="checkbox" id="overlap" checked> Show combos that overlap (dashed)</label><div id="panel"></div></div>
+</main>
+<footer><a href="https://vams.dev" target="_blank" rel="noopener">vams.dev</a></footer>
+<div id="toast" role="status"></div>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+name: A combo is wrong
+description: The layout, rules or reward doesn't match the game
+labels: [bug]
+body:
+  - type: input
+    id: combo
+    attributes: { label: Which combo? }
+    validations: { required: true }
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it be?
+      description: A screenshot of it working in game helps the most.
+    validations: { required: true }
